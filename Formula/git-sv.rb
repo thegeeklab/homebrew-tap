@@ -1,8 +1,8 @@
 class GitSv < Formula
   desc "Semantic versioning tool for git based on conventional commits"
   homepage "https://github.com/thegeeklab/git-sv"
-  url "https://github.com/thegeeklab/git-sv/archive/refs/tags/v3.0.7.tar.gz"
-  sha256 "9fe6ebd090a6e27f5d1bbf3f2b7b029a1878d9630647cdb19d1212d59712f47a"
+  url "https://github.com/thegeeklab/git-sv/archive/refs/tags/v3.0.8.tar.gz"
+  sha256 "e4a2cf2c0e4c2e665239ac624a8fb78a6d7c3e660557143df832aa5d94262ebf"
   license "MIT"
   head "https://github.com/thegeeklab/git-sv.git", branch: "main"
 
